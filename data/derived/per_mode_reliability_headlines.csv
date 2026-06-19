@@ -1,0 +1,6 @@
+mode_id,mode_name,paper_status,reported_ac1,reported_single_reviewer_fn
+1.1,task constraint compliance / disobey task specification,contested high-prevalence,about 0.83,about 17% for poor task constraint compliance
+1.5,unaware of termination / stopping conditions,contested high-prevalence,about 0.81,noted among contested modes
+2.2,fail to elicit clarification,near contested / high prevalence,about 0.87,about 10%
+3.2,information withholding / incomplete verification depending taxonomy round,contested high-prevalence,about 0.83,about 20%
+2.7,ignoring suggestions from agents,lowest AC1 but zero prevalence in MAD headline,about 0.76,excluded from headline prevalence claim

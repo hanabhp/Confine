@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Secrets
+.env
+*.key
+*.pem
+anthropic_key*
+openai_key*
+*api_key*
+*secret*
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+tmp/
+.cache/
+
+# Archives
+*.zip
+*.tar.gz
+
+# Raw provider logs should not be committed
+*raw_api*
+*provider_raw*

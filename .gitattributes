@@ -1,0 +1,5 @@
+*.csv diff
+*.json diff
+*.jsonl -diff
+*.png binary
+*.pdf binary

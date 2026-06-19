@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Failsafe: Measuring How Reliably Agent Failures Are Detected"
+message: "If you use this artifact, please cite the paper and this repository."
+type: software
+authors:
+  - family-names: Pasandi
+    given-names: Hana
+repository-code: "https://github.com/<your-org>/<your-repo>"
+abstract: "Analysis code and derived results for measuring failure-detection reliability in multi-agent LLM systems."
+license: "MIT"

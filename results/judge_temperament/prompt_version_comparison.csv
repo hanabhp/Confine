@@ -1,0 +1,3 @@
+prompt,rows,human_pos,human_neg,TP,FN,FP,TN,agreement_pct,recall_on_pos_pct,miss_rate_on_pos_pct,fp_rate_on_neg_pct,precision_pct,defer_rows,defer_rate_pct,mean_latency_ms,p95_latency_ms,mean_failure_score
+v2_strict_binary_balanced112,112,56,56,13,43,4,52,58.04,23.21,76.79,7.14,76.47,0,0.0,3173.96,4982.25,0.21
+v3_present_absent_uncertain_balanced112,112,56,56,23,33,12,43,58.93,41.07,58.93,21.43,65.71,1,0.89,3696.95,6594.85,0.324
